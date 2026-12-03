@@ -1,0 +1,6 @@
+print("Line one\nLine two")
+print("Name\tAge\tCity")
+print("Rahul\t20\tDelhi")
+print("This is a backslash: \\")
+print("She said \"Hello\"")
+print('It\'s a nice day')

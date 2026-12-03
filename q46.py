@@ -1,0 +1,8 @@
+t = ("a", "b", "c", "d", "e")
+print("Tuple:", t)
+print("t[0]  =", t[0])
+print("t[2]  =", t[2])
+print("t[4]  =", t[4])
+print("t[-1] =", t[-1])
+print("t[-3] =", t[-3])
+print("t[-5] =", t[-5])

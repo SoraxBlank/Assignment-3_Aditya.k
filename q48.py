@@ -1,0 +1,10 @@
+a = (1, 2, 3)
+b = (4, 5, 6)
+print("Concatenation:", a + b)
+print("Repetition:", a * 3)
+t = a + b
+print("t[1:4] =", t[1:4])
+print("t[:3]  =", t[:3])
+print("t[3:]  =", t[3:])
+print("t[::2] =", t[::2])
+print("t[::-1] =", t[::-1])
